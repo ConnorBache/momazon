@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Momazon for Windows</title>
+<link rel="icon" href="bag.svg">
+<style>
+*{box-sizing:border-box}
+body{background:#fffcf6;color:#172c43;font:18px/1.45 "Segoe UI",system-ui,sans-serif;margin:0;text-align:center}
+main{width:min(100%,540px);margin:auto;padding:clamp(24px,10vh,110px) 20px 28px}
+h1{font:700 clamp(40px,10vw,58px)/1.12 Georgia,serif;margin:4px 0 16px;letter-spacing:-.04em}
+p{margin:0 0 18px}
+a{color:inherit;text-underline-offset:4px}
+.action{background:#172c43;color:white;text-decoration:none;display:block;padding:16px 10px;border-radius:12px;font-weight:600;margin:28px 0}
+.action:hover{background:#294864}
+ol{text-align:left;padding-left:26px;margin:22px 0}
+li{padding-left:5px;margin:10px 0}
+details{text-align:left;margin-top:24px;font-size:16px}
+summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+details p{margin:10px 0}
+#qr{width:min(100%,380px);display:block;margin:auto;height:auto;image-rendering:pixelated}
+.phone main{padding-top:20px}
+.phone #logo{width:42px;height:auto}
+.phone h1{font-size:36px}
+.phone ol{margin:10px 0 16px;font-size:17px}
+.phone li{margin:5px 0}
+.phone p{margin:12px 0}
+</style>
+<main>
+<img id="logo" src="bag.svg" width="66" height="69" alt="">
+<h1>Momazon</h1>
+<section id="pc">
+<p>Clip coupons and compare prices as you shop on Amazon.</p>
+<a class="action" download href="Momazon-Setup.msi">Download Momazon for Windows</a>
+<ol>
+<li>Open <strong>Momazon-Setup</strong> in Downloads.</li>
+<li>Choose <strong>Clip coupons and compare stores</strong>.</li>
+<li>Sign in to Amazon inside Momazon.</li>
+</ol>
+<p>Next time, open Momazon from your desktop.</p>
+<details><summary>What if Windows shows a warning?</summary><p>This installer is unsigned. If Windows blocks it or you’re unsure, cancel setup and ask the person who gave you the card for help.</p></details>
+</section>
+<section id="mobile" hidden>
+<p>On your Windows laptop</p>
+<ol>
+<li>Open <strong>Camera</strong> from the Start menu.</li>
+<li>Choose <strong>Barcode</strong> on the right.</li>
+<li>Hold this code up to the laptop camera, then click the link at the bottom.</li>
+</ol>
+<img id="qr" width="370" height="370" alt="QR code for the Momazon download page">
+<p>Or type this address into your laptop browser<br><strong>connorbache.github.io/momazon</strong></p>
+<a href="mailto:?subject=Momazon%20for%20Windows&amp;body=Open%20this%20link%20on%20your%20Windows%20laptop%20to%20install%20Momazon%3A%0Ahttps%3A%2F%2Fconnorbache.github.io%2Fmomazon%2F">Email yourself the link</a>
+</section>
+</main>
+<script>
+if(!/Windows NT/i.test(navigator.userAgent)){
+ document.body.className='phone'
+ document.querySelector('#pc').hidden=true
+ document.querySelector('#mobile').hidden=false
+ document.querySelector('#qr').src='code.png'
+}
+</script>
+</html>
